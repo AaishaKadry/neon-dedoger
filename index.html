@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090b18">
+    <title>Neon Dodger</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/game.js"></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <div>
+          <p class="eyebrow">ARCADE // 001</p>
+          <h1>NEON DODGER</h1>
+        </div>
+        <div class="game-hud" aria-label="Game statistics">
+          <p class="hud-item">
+            <span class="hud-label">CURRENT SCORE</span>
+            <span class="hud-value score-value" id="score">0</span>
+          </p>
+          <p class="hud-item">
+            <span class="hud-label">HIGH SCORE</span>
+            <span class="hud-value score-value" id="high-score">0</span>
+          </p>
+          <p class="hud-item">
+            <span class="hud-label">DIFFICULTY LEVEL</span>
+            <span class="hud-value difficulty-value" id="difficulty-level">LEVEL 1 - EASY</span>
+          </p>
+        </div>
+      </header>
+
+      <section class="game-panel" aria-label="Game area">
+        <canvas
+          id="game-canvas"
+          width="960"
+          height="540"
+          aria-label="Neon Dodger game area."
+        >
+          Your browser does not support the HTML canvas element.
+        </canvas>
+      </section>
+
+      <footer class="game-footer">
+        <button class="start-button" id="start-button" type="button">
+          Start Game
+        </button>
+        <button class="control-button" id="pause-button" type="button" hidden>
+          Pause
+        </button>
+        <button class="control-button" id="menu-button" type="button" hidden>
+          Main Menu
+        </button>
+        <button
+          class="control-button"
+          id="mute-button"
+          type="button"
+          aria-pressed="false"
+        >
+          Mute
+        </button>
+        <div class="touch-controls" aria-label="Touch movement controls">
+          <button class="touch-button" id="touch-left" type="button" aria-label="Move left">
+            &#9664;
+          </button>
+          <button class="touch-button" id="touch-right" type="button" aria-label="Move right">
+            &#9654;
+          </button>
+        </div>
+        <p class="game-message" id="game-message" aria-live="polite">
+          Your game is ready when you are.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
